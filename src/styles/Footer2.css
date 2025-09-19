@@ -1,0 +1,44 @@
+.footer-legal {
+  background-color: #f8f7fc;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #333;
+  font-size: 14px;
+}
+
+.footer-legal p {
+  margin: 0;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.footer-links {
+  margin: 5px 0;
+}
+
+.footer-links a {
+  color: #222;
+  text-decoration: none;
+  margin: 0 5px;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  color: #6b4eff;
+}
+
+.footer-links span {
+  margin: 0 5px;
+  color: #555;
+}
+
+.footer-subtext {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #555;
+}
+
+.footer-subtext span {
+  margin: 0 5px;
+}
